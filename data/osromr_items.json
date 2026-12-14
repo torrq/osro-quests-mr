@@ -8522,7 +8522,7 @@
   },
   "2784": {
     "name": "Christmas Music Box",
-    "desc": "A cute music box which contains a Singing Crystal in it. Listen carefully, and you can hear Christmas carols.\nEnables Lv.1 Christmas Carol\nClass:^6666CC Accessory^000000\nDefense:^0000FF 0^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "A cute music box which contains a Singing Crystal in it. Listen carefully, and you can hear Christmas carols.\nEnables Lv.1 Christmas Carol\nSource:^777777 Christmas Event^000000\nClass:^6666CC Accessory^000000\nDefense:^0000FF 0^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "2785": {
     "name": "Orlean's Glove",
@@ -15325,7 +15325,7 @@
   },
   "5381": {
     "name": "Santa Poring Hat",
-    "desc": "[ ^FF0000Cannot be traded. ]^000000\nA cute hat made from a hopping Poring wearing a Santa's Hat.\nMdef +2\nIncreases physical damage inflicted on ^777777Shadow^000000 elemental monsters by 3%.\nReduces damage taken from ^777777Shadow^000000 elemental attack by 3%.\n^FF0000Unrefineable^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 2^000000\nPosition:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nA cute hat made from a hopping Poring wearing a Santa's Hat.\nMdef +2\nIncreases physical damage inflicted on ^777777Shadow^000000 elemental monsters by 3%.\nReduces damage taken from ^777777Shadow^000000 elemental attack by 3%.\n^FF0000Unrefineable^000000\nSource:^777777 2025 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 2^000000\nPosition:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000",
     "slot": 1
   },
   "5382": {
@@ -15367,7 +15367,7 @@
   },
   "5390": {
     "name": "Twin Pom Blue Santa Hat",
-    "desc": "[ ^FF0000Cannot be traded. ]^000000\nA double-pommed Blue Christmas Cap\nDuring the Holiday Season of December 20 through January 6, 2012.\nOn Monster Kill has chance to drop a Xmas Gift!\nPosition:^6666CC Upper^000000\nDefense:^0000FF 2^000000\nWeight:^009900 0^000000\nLevel Requirement:^009900 1^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nA double-pommed Blue Christmas Cap\nDuring the Holiday Season of December 20 through January 6, 2012.\nOn Monster Kill has chance to drop a Xmas Gift!\nSource:^777777 2025 Christmas^000000\nPosition:^6666CC Upper^000000\nDefense:^0000FF 2^000000\nWeight:^009900 0^000000\nLevel Requirement:^009900 1^000000\nJobs:^6666CC All^000000"
   },
   "5391": {
     "name": "Crunch Toast",
@@ -15775,7 +15775,7 @@
   },
   "5483": {
     "name": "Odin's Mask",
-    "desc": "A mask worn once worn by Odin during a fierce battle between the gods and humans.\nHit -10,\nIncreases damage to ^6666CCDemihuman^000000 monsters by 6%.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 1^000000\nPosition:^6666CC Middle, Lower^000000\nWeight:^009900 10^000000\nLevel Requirement:^009900 50^000000\nJobs:^6666CC Every Job except Novice^000000"
+    "desc": "A mask worn once worn by Odin during a fierce battle between the gods and humans.\nHit -10,\nIncreases damage to ^6666CCDemihuman^000000 monsters by 6%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nIncrease damage to demihuman by 1%\n------------------------\nSource:^777777 Monster Arena^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 1^000000\nPosition:^6666CC Middle, Lower^000000\nWeight:^009900 10^000000\nLevel Requirement:^009900 50^000000\nJobs:^6666CC Every Job except Novice^000000"
   },
   "5484": {
     "name": "Holidays Hat",
@@ -15795,7 +15795,7 @@
   },
   "5488": {
     "name": "Twin Pom Santa Hat",
-    "desc": "[ ^FF0000Cannot be traded. ]^000000\nAn adorable Twin Pom Santa Hat.\nLuk +1\nMdef +1\nClass:^6666CC Headgear^000000\nDefense:^0000FF 1^000000\nPosition:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nAn adorable Twin Pom Santa Hat.\nLuk +1\nMdef +1\nSource:^777777 2025 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 1^000000\nPosition:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "5489": {
     "name": "Love Daddy Hat",
@@ -42726,13 +42726,11 @@
   },
   "18585": {
     "name": "Orange Bunny Band",
-    "desc": "A hairband that attracts men. You can wear it when you want to look sexy. Your sexiness increases to 100%.\nSource:^777777 KoE Point Shop^000000\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000",
-    "slot": 1
+    "desc": "-------------------------\nIncrease EXP gained from killing monsters by 15%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nSP +50\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "18586": {
     "name": "Violet Bunny Band",
-    "desc": "A hairband that attracts men. You can wear it when you want to look sexy. Your sexiness increases to 100%.\nSource:^777777 WoE Point Shop^000000\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000",
-    "slot": 1
+    "desc": "-------------------------\nIncrease EXP gained from killing monsters by 15%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nSP +50\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "18587": {
     "name": "Blue Bunny Band",
@@ -44060,23 +44058,19 @@
   },
   "18887": {
     "name": "Aqua Bunny Band",
-    "desc": "A hairband that attracts individuals.\nYou can wear it when you want to look sexy.\nSexiness increases by 100%.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000",
-    "slot": 1
+    "desc": "-------------------------\nIncrease EXP gained from killing monsters by 15%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nSP +50\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "18888": {
     "name": "Maroon Bunny Band",
-    "desc": "A hairband that attracts individuals.\nYou can wear it when you want to look sexy.\nSexiness increases by 100%.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000",
-    "slot": 1
+    "desc": "-------------------------\nIncrease EXP gained from killing monsters by 15%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nSP +50\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "18889": {
     "name": "Golden Bunny Band",
-    "desc": "A hairband that attracts individuals.\nYou can wear it when you want to look sexy.\nSexiness increases by 100%.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000",
-    "slot": 1
+    "desc": "-------------------------\nIncrease EXP gained from killing monsters by 15%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nSP +50\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "18890": {
     "name": "Gray Bunny Band",
-    "desc": "A hairband that attracts individuals.\nYou can wear it when you want to look sexy.\nSexiness increases by 100%.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000",
-    "slot": 1
+    "desc": "-------------------------\nIncrease EXP gained from killing monsters by 15%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nSP +50\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "18891": {
     "name": "Husky Hat",
@@ -46288,7 +46282,7 @@
   },
   "19686": {
     "name": "Santa Doll Headband",
-    "desc": "An exclusive headgear used for the ^0000FFChristmas Upgrading Event^000000.\nSanta Claus doll-themed headband.\nWhen attacking, has chance to transform into 'Antonio'.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 0^000000\nLevel Requirement:^009900 1^000000\nJobs:^6666CC All^000000"
+    "desc": "An exclusive headgear used for the ^0000FFChristmas Upgrading Event^000000.\nSanta Claus doll-themed headband.\nWhen attacking, has chance to transform into 'Antonio'.\nSource:^777777 Christmas Event^000000\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 0^000000\nLevel Requirement:^009900 1^000000\nJobs:^6666CC All^000000"
   },
   "19687": {
     "name": "Lush Rose",
@@ -48413,7 +48407,7 @@
   },
   "20219": {
     "name": "Angel Marcher Hat",
-    "desc": "Sacred hat with large wings and shining angel rings.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 0^000000\nLevel Requirement:^009900 1^000000\nJobs:^6666CC All^000000"
+    "desc": "Sacred hat with large wings and shining angel rings.\nMax Weight + 500\nIncreases damage inflicted on Angel monsters by 3%.\nIncreases experience gained from defeating monsters by 10%.\nSource:^777777 Monthsary Giveaway^000000\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 0^000000\nLevel Requirement:^009900 1^000000\nJobs:^6666CC All^000000"
   },
   "20220": {
     "name": "Dark Night Veil",
@@ -49605,7 +49599,7 @@
   },
   "20545": {
     "name": "Christmas Guardian Tree",
-    "desc": "A christmas tree-shaped lantern decoration that enhances the christmas atmosphere.\nThis christmas tree has holy power.\nClass:^6666CC Garment^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "-------------------------\nMax Weight +500\nGives +1 random stat when equipped.\nIncrease EXP gained from killing monsters by 15%\n------------------------\nSource:^777777 Monthsary Giveaway^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
   },
   "20546": {
     "name": "Backside Ribbon Bell",
@@ -60749,15 +60743,15 @@
   },
   "31204": {
     "name": "Drooping White Cat",
-    "desc": "얼굴 표정이 기분에 따라 바뀌는 신기한 고양이 모자.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "¾ó±¼ Ç¥Á¤ÀÌ ±âºÐ¿¡ µû¶ó ¹Ù²î´Â ½Å±âÇÑ °í¾çÀÌ ¸ðÀÚ.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
   },
   "31205": {
     "name": "Large Orc Hero Helm",
-    "desc": "진정한 오크 히어로의 투구. 하지만 너무 커서 잘못하면 목을 다칠 것만 같다.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC 상중단 ^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "ÁøÁ¤ÇÑ ¿ÀÅ© È÷¾î·ÎÀÇ Åõ±¸. ÇÏÁö¸¸ ³Ê¹« Ä¿¼­ Àß¸øÇÏ¸é ¸ñÀ» ´ÙÄ¥ °Í¸¸ °°´Ù.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC »óÁß´Ü ^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
   },
   "31206": {
     "name": "Rune Hairband",
-    "desc": "금실로 룬 문자를 수놓은 머리띠.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC 상중단 ^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "±Ý½Ç·Î ·é ¹®ÀÚ¸¦ ¼ö³õÀº ¸Ó¸®¶ì.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC »óÁß´Ü ^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
   },
   "31207": {
     "name": "Dokkebi Mask",
@@ -60953,7 +60947,7 @@
   },
   "31255": {
     "name": "Sweet Helmet",
-    "desc": "멜론 모양을 한 귀여운 헬멧. 달콤이 껍질을 장인이 무늬를 맞춰 만든 것으로 섬세한 손길이 느껴진다.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC 상중단 ^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "¸á·Ð ¸ð¾çÀ» ÇÑ ±Í¿©¿î Çï¸ä. ´ÞÄÞÀÌ ²®ÁúÀ» ÀåÀÎÀÌ ¹«´Ì¸¦ ¸ÂÃç ¸¸µç °ÍÀ¸·Î ¼¶¼¼ÇÑ ¼Õ±æÀÌ ´À²¸Áø´Ù.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC »óÁß´Ü ^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
   },
   "31256": {
     "name": "Jaguar Mask",
@@ -60969,15 +60963,15 @@
   },
   "31261": {
     "name": "Soda in Mouth",
-    "desc": "시원하고 상쾌한 탄산음료. 팝콘의 좋은 친구.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Lower^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "½Ã¿øÇÏ°í »óÄèÇÑ Åº»êÀ½·á. ÆËÄÜÀÇ ÁÁÀº Ä£±¸.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Lower^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
   },
   "31262": {
     "name": "Disposable 3D Glasses",
-    "desc": "^000088임대 아이템^000000\n축제를 즐길 수 있도록 팝콘 페스타 기간동안 대여해주는 일회용 3D 안경.\n대여기간은 1일. 의상 일회용 팝콘 모자와 의상 입에 무는 소다를 함께 착용하면 어쩐지 매우 기분이 들뜬다.\n사냥으로 얻는 경험치+10%,\n이벤트 기간 동안 의상 입에 무는 소다와 의상 팝콘 모자와 함께 착용 시 이벤트 몬스터에게 주는 모든 데미지 50% 증가\n(해당 아이템의 옵션은 2017년 7월 첫번째 주 정기점검시 삭제됩니다.)\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC 중단 ^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "^000088ÀÓ´ë ¾ÆÀÌÅÛ^000000\nÃàÁ¦¸¦ Áñ±æ ¼ö ÀÖµµ·Ï ÆËÄÜ Æä½ºÅ¸ ±â°£µ¿¾È ´ë¿©ÇØÁÖ´Â ÀÏÈ¸¿ë 3D ¾È°æ.\n´ë¿©±â°£Àº 1ÀÏ. ÀÇ»ó ÀÏÈ¸¿ë ÆËÄÜ ¸ðÀÚ¿Í ÀÇ»ó ÀÔ¿¡ ¹«´Â ¼Ò´Ù¸¦ ÇÔ²² Âø¿ëÇÏ¸é ¾îÂ¾Áö ¸Å¿ì ±âºÐÀÌ µé¶á´Ù.\n»ç³ÉÀ¸·Î ¾ò´Â °æÇèÄ¡+10%,\nÀÌº¥Æ® ±â°£ µ¿¾È ÀÇ»ó ÀÔ¿¡ ¹«´Â ¼Ò´Ù¿Í ÀÇ»ó ÆËÄÜ ¸ðÀÚ¿Í ÇÔ²² Âø¿ë ½Ã ÀÌº¥Æ® ¸ó½ºÅÍ¿¡°Ô ÁÖ´Â ¸ðµç µ¥¹ÌÁö 50% Áõ°¡\n(ÇØ´ç ¾ÆÀÌÅÛÀÇ ¿É¼ÇÀº 2017³â 7¿ù Ã¹¹øÂ° ÁÖ Á¤±âÁ¡°Ë½Ã »èÁ¦µË´Ï´Ù.)\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Áß´Ü ^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
   },
   "31263": {
     "name": "Disposable Popcorn Hat",
-    "desc": "^000088임대 아이템^000000\n축제를 즐길 수 있도록 팝콘 페스타 기간동안 대여해주는 일회용 팝콘 모자. 대여기간은 1일. 의상 일회용 3D 안경과 의상 입에 무는 소다를 함께 착용하면 어쩐지 매우 기분이 들뜬다.\n이벤트 기간동안 올 스테이터스 + 5.\n의상 일회용 3D 안경과 의상 입에 무는 소다와 함께 착용 시 고소한 버터팝콘 회복력 200%증가\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "^000088ÀÓ´ë ¾ÆÀÌÅÛ^000000\nÃàÁ¦¸¦ Áñ±æ ¼ö ÀÖµµ·Ï ÆËÄÜ Æä½ºÅ¸ ±â°£µ¿¾È ´ë¿©ÇØÁÖ´Â ÀÏÈ¸¿ë ÆËÄÜ ¸ðÀÚ. ´ë¿©±â°£Àº 1ÀÏ. ÀÇ»ó ÀÏÈ¸¿ë 3D ¾È°æ°ú ÀÇ»ó ÀÔ¿¡ ¹«´Â ¼Ò´Ù¸¦ ÇÔ²² Âø¿ëÇÏ¸é ¾îÂ¾Áö ¸Å¿ì ±âºÐÀÌ µé¶á´Ù.\nÀÌº¥Æ® ±â°£µ¿¾È ¿Ã ½ºÅ×ÀÌÅÍ½º + 5.\nÀÇ»ó ÀÏÈ¸¿ë 3D ¾È°æ°ú ÀÇ»ó ÀÔ¿¡ ¹«´Â ¼Ò´Ù¿Í ÇÔ²² Âø¿ë ½Ã °í¼ÒÇÑ ¹öÅÍÆËÄÜ È¸º¹·Â 200%Áõ°¡\nClass:^6666CC Headgear^000000\nLocation:^6666CC Upper^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
   },
   "31264": {
     "name": "Wings of Protector(Lower)",
@@ -61137,7 +61131,7 @@
   },
   "31304": {
     "name": "Summer Fan",
-    "desc": "무더운 한 여름에 꼭 필요한 부채. 바람이 필요할 때, 강렬한 햇빛을 가릴때 등등 다양하게 사용할 수 있다.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Lower^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "¹«´õ¿î ÇÑ ¿©¸§¿¡ ²À ÇÊ¿äÇÑ ºÎÃ¤. ¹Ù¶÷ÀÌ ÇÊ¿äÇÒ ¶§, °­·ÄÇÑ ÇÞºûÀ» °¡¸±¶§ µîµî ´Ù¾çÇÏ°Ô »ç¿ëÇÒ ¼ö ÀÖ´Ù.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Lower^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
   },
   "31306": {
     "name": "Toucan Hat",
@@ -61193,7 +61187,7 @@
   },
   "31319": {
     "name": "Summer Fan",
-    "desc": "^000088임대 아이템^000000\n7월 국수 축제 기간 동안 일정 시간 대여해서 사용할 수 있는 부채.\n이벤트 기간 동안 공격 속도 증가(공격 후 딜레이 5% 감소) , 변동 캐스팅 5% 감소.\n의상 바람개비와 함께 착용시 고정 캐스팅 0.2초 감소한다.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Lower^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
+    "desc": "^000088ÀÓ´ë ¾ÆÀÌÅÛ^000000\n7¿ù ±¹¼ö ÃàÁ¦ ±â°£ µ¿¾È ÀÏÁ¤ ½Ã°£ ´ë¿©ÇØ¼­ »ç¿ëÇÒ ¼ö ÀÖ´Â ºÎÃ¤.\nÀÌº¥Æ® ±â°£ µ¿¾È °ø°Ý ¼Óµµ Áõ°¡(°ø°Ý ÈÄ µô·¹ÀÌ 5% °¨¼Ò) , º¯µ¿ Ä³½ºÆÃ 5% °¨¼Ò.\nÀÇ»ó ¹Ù¶÷°³ºñ¿Í ÇÔ²² Âø¿ë½Ã °íÁ¤ Ä³½ºÆÃ 0.2ÃÊ °¨¼ÒÇÑ´Ù.\nClass:^6666CC Headgear^000000\nLocation:^6666CC Lower^000000\nWeight:^006600 0^000000\nLevel Requirement:^006600 1^000000\nJobs:^6666CC All^000000"
   },
   "31320": {
     "name": "Pinwheel Hat",
@@ -63074,6 +63068,14 @@
   "40173": {
     "name": "Supply Box I",
     "desc": "A box that contains minimal supply.\n^FFFFFF_^000000\nWeight:^009900 1^000000"
+  },
+  "40174": {
+    "name": "Christmas Coin 2026",
+    "desc": "A special event coin to commemorate the Christmas season in the Rune of Midgard.\n^FFFFFF_^000000\nSource:^777777 2026 Christmas^000000\nWeight:^006600 1^000000"
+  },
+  "40175": {
+    "name": "Rainbow Stocking 2026",
+    "desc": "A Christmas rainbow stocking from which presents were stolen through a hole made in the bottom..\n^FFFFFF_^000000\nSource:^777777 2026 Christmas^000000\nWeight:^006600 0.1^000000"
   },
   "40201": {
     "name": "Streamer Box",
@@ -65922,6 +65924,82 @@
     "name": "Gemini-S58 Card [Void]",
     "desc": "Nullify 80% magic\nspells, including\nsupportive skills,\nthat target character.\nReceive 10% less damage from Medium size enemy.\nIncreases damage dealing to Neutral Property by 5%.\n^FF0000Does not work when GTB Card Void is equipped.^000000\nClass: ^777777Card^000000\nCompound on: ^777777Shield^000000\nWeight: ^7777771^000000"
   },
+  "43736": {
+    "name": "Eddga Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nEnable effect of the\nEndure skill so long\nas the Footgear to\nwhich this card is\ncompounded is equipped.\nIncreased Max HP by 10%\nMovement Speed + 50%\nGrants a high chance bypassing traps while walking.\nClass: ^777777Void Card^000000\nCompound on: ^777777Footwear^000000\nWeight: ^7777771^000000"
+  },
+  "43737": {
+    "name": "Maya Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nReflect single target attack Magic back at the caster (Success Chance 10%).\nAll Stats + 2, ATK + 2\nClass: ^777777Void Card^000000\nCompound on: ^777777Accessory^000000\nWeight: ^7777771^000000"
+  },
+  "43738": {
+    "name": "Doppelganger Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nIncreases Attack Speed by 100%.\n[ ^2EDE28Knight Class^000000 ]\nInflict 150% more damage with Critical attacks.\nClass: ^777777Void Card^000000\nCompound on: ^777777Accessory^000000\nWeight: ^7777771^000000"
+  },
+  "43739": {
+    "name": "Lord of The Dead Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nIncrease damage on\nBoss monsters by 35%.\nAlso increases power\nof ^FF0000Bowling Bash^000000, ^FF0000Brandish Spear^000000 and ^FF0000Spiral Pierce^000000\nskill by 30%.\nClass: ^777777Void Card^000000\nCompound on: ^777777Weapon^000000\nWeight: ^7777771^000000"
+  },
+  "43740": {
+    "name": "Osiris Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nIncrease Sonic Blow and Grimtooth damage by 35%.\nClass: ^777777Card^000000\nCompound on: ^777777Weapon^000000\nWeight: ^7777771^000000"
+  },
+  "43741": {
+    "name": "Baphomet Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nAll Stats + 2\nEndow a weapon with damage that will splash 2 cells around the character with each attack.\nAdds 100% resistance\nto the Stone and Sleep\nstatuses if base VIT\nis 80 or greater.\nClass: ^777777Void Card^000000\nCompound on: ^777777Headgear^000000\nWeight: ^7777771^000000"
+  },
+  "43742": {
+    "name": "Orc Lord Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nStr + 3\nAdds 25% chance to ignore Physical Reflect Damage when attacking enemies.\nClass: ^777777Card^000000\nCompound on: ^777777Headgear^000000\nWeight: ^7777771^000000"
+  },
+  "43743": {
+    "name": "Kiel-D-01 Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nReduces all skill's after-cast delay by 30%.\nClass: ^777777Card^000000\nCompound on: ^777777Headgear^000000\nWeight: ^7777771^000000"
+  },
+  "43744": {
+    "name": "Golden Thiefbug Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\n^FF0000This card doesn't work with Lord Knight Card.^000000\nNullifies 20% of magic damage being received.\nWhen paired with another GTB Card [Void], it can blocks spells including supportive skills that target character.\n^FF0000Does not work when any Golden Thief Bug Card is equipped.^000000\nClass: ^777777Card^000000\nCompound on: ^777777Headgear^000000\nWeight: ^7777771^000000"
+  },
+  "43745": {
+    "name": "Orc Hero Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nGain immunity to\nthe ^880000Stun^000000 status.\nAll Stats + 3\nClass: ^777777Card^000000\nCompound on: ^777777Headgear^000000\nWeight: ^7777771^000000"
+  },
+  "43746": {
+    "name": "Tao Gunka Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nAll Stats + 1\nMax HP +110%, DEF - 50 and MDEF - 50.\nClass: ^777777Card^000000\nCompound on: ^777777Armor^000000\nWeight: ^7777771^000000"
+  },
+  "43747": {
+    "name": "Ifrit Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nAll Stats + 2\nIncrease Max HP by 2%.\nIncreases damage of ^FF0000Fire Bolt^000000, ^FF0000Cold Bolt^000000 and ^FF0000Lightning Bolt^000000 skill by 30%.\nClass: ^777777Card^000000\nCompound on: ^777777Accessory^000000\nWeight: ^7777771^000000"
+  },
+  "43748": {
+    "name": "Phreeoni Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nHIT +200\nGives 50% Lifesteal\nMakes weapon unstrippable.\nAdds 10% chance to bypass Defender skill effect.\nClass: ^777777Card^000000\nCompound on: ^777777Weapon^000000\nWeight: ^7777771^000000"
+  },
+  "43749": {
+    "name": "Ghostring Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nEnchant an Armor\nwith the ^777777Ghost^000000 property. Maximum HP + 25%.\nClass: ^777777Card^000000\nCompound on: ^777777Armor^000000\nWeight: ^7777771^000000"
+  },
+  "43750": {
+    "name": "Deviling Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nIncreases resistance to all elemental properties by 20%.\nFLEE + 15, MDEF + 5.\nClass: ^777777Card^000000\nCompound on: ^777777Garment^000000\nWeight: ^7777771^000000"
+  },
+  "43751": {
+    "name": "Entweihen Crothen Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nATK + 5%, MATK + 30%\nClass: ^777777Card^000000\nCompound on: ^777777Armor^000000\nWeight: ^7777771^000000"
+  },
+  "43752": {
+    "name": "Executioner Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nATK + 3%\nAll Stats + 1\nClass: ^777777Card^000000\nCompound on: ^777777Footwear^000000\nWeight: ^7777771^000000"
+  },
+  "43753": {
+    "name": "Maya Purple Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nFlee +20\nPerfect Dodge +5\nMaximum HP & SP +1%\nEnable to see hidden enemies.\nClass: ^777777Card^000000\nCompound on: ^777777Headgear^000000\nWeight: ^7777771^000000"
+  },
+  "43754": {
+    "name": "Gemini-S58 Card [Void] B",
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nNullify 80% magic\nspells, including\nsupportive skills,\nthat target character.\nReceive 10% less damage from Medium size enemy.\nIncreases damage dealing to Neutral Property by 5%.\n^FF0000Does not work when GTB Card Void is equipped.^000000\nClass: ^777777Card^000000\nCompound on: ^777777Shield^000000\nWeight: ^7777771^000000"
+  },
   "43800": {
     "name": "Infused Turtle General Card",
     "desc": "Atk +20%\n^FF0000This item does NOT work in PVP and GVG maps.^000000\nIncrease magic and physical damage on ALL monsters by 2%.\nClass:^6666CC Card^000000\nCompound on:^FF0000 Weapon^000000\nWeight:^009900 1^000000"
@@ -67759,23 +67837,23 @@
   },
   "46019": {
     "name": "Angeling Bag",
-    "desc": "A poring-type of bag that will surely carry your items for you.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "A poring-type of bag that will surely carry your items for you.\n-------------------------\nIncreases experience gained from defeating monsters by 15%.\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nHP + 50\n--------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46020": {
     "name": "Archangeling Bag",
-    "desc": "A poring-type of bag that will surely carry your items for you.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "A poring-type of bag that will surely carry your items for you.\n-------------------------\nIncreases experience gained from defeating monsters by 15%.\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nHP + 50\n--------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46021": {
     "name": "Bombring Bag",
-    "desc": "A poring-type of bag that will surely carry your items for you.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "A poring-type of bag that will surely carry your items for you.\n-------------------------\nIncreases experience gained from defeating monsters by 15%.\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nHP + 50\n--------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46022": {
     "name": "Deviling Bag",
-    "desc": "A poring-type of bag that will surely carry your items for you.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "A poring-type of bag that will surely carry your items for you.\n-------------------------\nIncreases experience gained from defeating monsters by 15%.\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nHP + 50\n--------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46023": {
     "name": "Ghostring Bag",
-    "desc": "A poring-type of bag that will surely carry your items for you.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "A poring-type of bag that will surely carry your items for you.\n-------------------------\nIncreases experience gained from defeating monsters by 15%.\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nHP + 50\n--------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46024": {
     "name": "Neko Bag",
@@ -67783,7 +67861,7 @@
   },
   "46025": {
     "name": "Nekoring Bag",
-    "desc": "A cute backpack that resembles a white cat.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "A cute backpack that resembles a white cat.\n-------------------------\nIncreases experience gained from defeating monsters by 15%.\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nHP + 50\n--------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46026": {
     "name": "Panda Bag",
@@ -68443,39 +68521,39 @@
   },
   "46509": {
     "name": "Black Atomic Aura",
-    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nMax Weight +500\nAll Stats +1\nIncrease drop rate for all items and cards by 5%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResistance to ^6666CCShadow^000000 Property by 1%.\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46510": {
     "name": "Blue Atomic Aura",
-    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nMax Weight +500\nAll Stats +1\nIncrease drop rate for all items and cards by 5%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResistance to ^6666CCWater^000000 Property by 1%.\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46511": {
     "name": "Green Atomic Aura",
-    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nMax Weight +500\nAll Stats +1\nIncrease drop rate for all items and cards by 5%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResistance to ^6666CCWind^000000 Property by 1%.\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46512": {
     "name": "Orange Atomic Aura",
-    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nMax Weight +500\nAll Stats +1\nIncrease drop rate for all items and cards by 5%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResistance to ^6666CCEarth^000000 Property by 1%.\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46513": {
     "name": "Pink Atomic Aura",
-    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nMax Weight +500\nAll Stats +1\nIncrease drop rate for all items and cards by 5%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResistance to ^6666CCNeutral^000000 Property by 1%.\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46514": {
     "name": "Purple Atomic Aura",
-    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nMax Weight +500\nAll Stats +1\nIncrease drop rate for all items and cards by 5%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResistance to ^6666CCPoison^000000 Property by 1%.\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46515": {
     "name": "Red Atomic Aura",
-    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nMax Weight +500\nAll Stats +1\nIncrease drop rate for all items and cards by 5%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResistance to ^6666CCFire^000000 Property by 1%.\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46516": {
     "name": "White Atomic Aura",
-    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nMax Weight +500\nAll Stats +1\nIncrease drop rate for all items and cards by 5%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResistance to ^6666CCGhost^000000 Property by 1%.\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46517": {
     "name": "Yellow Atomic Aura",
-    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
+    "desc": "These group of atoms can disintegrate anyone who oppose the wielder.\nMax Weight +500\nAll Stats +1\nIncrease drop rate for all items and cards by 5%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResistance to ^6666CCHoly^000000 Property by 1%.\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 5^000000\nJobs:^6666CC All^000000"
   },
   "46518": {
     "name": "Black Destiny Aura",
@@ -70398,15 +70476,15 @@
   },
   "46998": {
     "name": "Legion Headpiece BLK",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nClass :^777777 Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nSTR +1\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "46999": {
     "name": "Legion Headpiece BLU",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nClass :^777777 Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nINT +1\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "47000": {
     "name": "Legion Headpiece GRN",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nClass :^777777 Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nDEX +1\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "47001": {
     "name": "Cat Paws",
@@ -70790,15 +70868,15 @@
   },
   "48001": {
     "name": "Legion Headpiece RED",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nClass :^777777 Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nAGI +1\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48002": {
     "name": "Legion Headpiece WHT",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nClass :^777777 Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nVIT +1\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48003": {
     "name": "Legion Headpiece YLW",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nClass :^777777 Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nLUK +1\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48004": {
     "name": "Legion Helmet",
@@ -73490,7 +73568,7 @@
   },
   "48679": {
     "name": "Flag Of Argentina",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n-------------------------\nMax Weight + 750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nATK & MATK + 3\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48680": {
     "name": "Flag Of Brazil",
@@ -73574,31 +73652,31 @@
   },
   "48700": {
     "name": "Raya Celebration Aura",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nMax HP/SP +1%\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48701": {
     "name": "Raya Celebration Emblem",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nATK and MATK +5\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48702": {
     "name": "Raya Celebration Shawl",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nDEF and MDEF +1\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48703": {
     "name": "Raya Celebration Songkok",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\nLevel up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nMovement Speed +5%\nAttack Speed +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nCritical +1\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48704": {
     "name": "Sun Wukong Burning Halo",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n-------------------------\nMax Weight + 600\nGives +1 random stat when equipped.\nDrop Rate of any items and cards increased by 6%.\n------------------------\n[^663399 Sun Wukong Set ^000000]\nAll Stats +1\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nAGI +1, MDEF +1\n--------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48705": {
     "name": "Sun Wukong Circlet",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n-------------------------\nMax Weight + 600\nGives +1 random stat when equipped.\nDrop Rate of any items and cards increased by 6%.\n------------------------\n[^663399 Sun Wukong Set ^000000]\nAll Stats +1\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nAGI +1, MDEF +1\n--------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48706": {
     "name": "Sun Wukong Golden Aura",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n-------------------------\nMax Weight + 600\nGives +1 random stat when equipped.\nDrop Rate of any items and cards increased by 6%.\n------------------------\n[^663399 Sun Wukong Set ^000000]\nAll Stats +1\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nDecreases damage taken from Physical and Magical attacks by 1%.\n--------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48707": {
     "name": "Titan Blade Captain Cape",
@@ -73614,15 +73692,15 @@
   },
   "48710": {
     "name": "Uchiha Madara Aura",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "-------------------------\nMax Weight +600\nMax HP +1%\nReduce Damage from elemental attacks by 2%\n------------------------\n[^663399 Uchiha Madara Set ^000000]\nAll Stats +1\n------------------------\n[ ^008000Deposit Effect^000000 ]\nATK & MATK +3\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48711": {
     "name": "Uchiha Madara Headgear",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "-------------------------\nMax Weight +600\nMax HP +1%\nReduce Damage from elemental attacks by 2%\n------------------------\n[^663399 Uchiha Madara Set ^000000]\nAll Stats +1\n------------------------\n[ ^008000Deposit Effect^000000 ]\nDEF & MDEF +2\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48712": {
     "name": "Uchiha Madara Susanoo",
-    "desc": "Level up your look with OldschoolRO's exclusive headgear!\nSource:^777777 Halloween Event^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+    "desc": "-------------------------\nMax Weight +600\nMax HP +1%\nReduce Damage from elemental attacks by 2%\n------------------------\n[^663399 Uchiha Madara Set ^000000]\nAll Stats +1\n------------------------\n[ ^008000Deposit Effect^000000 ]\nReduce Damage from elemental attacks by 1%\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
   },
   "48713": {
     "name": "Hiei Aura",
@@ -73647,6 +73725,83 @@
   "48718": {
     "name": "Kurama Rose Aura",
     "desc": "-------------------------\nMax Weight +700\nIncrease Damage to Demihuman by 1%.\nGives +1 random stat when equipped.\n------------------------\n[^663399 Kurama Set ^000000]\nAll Stats +1\nReduce range and near attacks by 2%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nDecrease Chance of being hit by Critical by 1%.\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48719": {
+    "name": "Aurora Snowfall",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nIncrease Damage to Boss Monster by 8%\nDrop Rate of any items and cards increased by 8%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nResist all elements except Neutral by 1%\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48720": {
+    "name": "Bitten Gingerbread Cookie",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nGives +1 random stat when equipped.\nIncrease Movement Speed by 6%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nReduce damage from Small Monster by 1%\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48721": {
+    "name": "Candy Cane Glasses",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nGives +1 random stat when equipped.\nIncrease Movement Speed by 6%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nReduce damage from Medium Monster by 1%\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48722": {
+    "name": "Frost Masquerade Mask",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nIncrease Damage to Boss Monster by 8%\nDrop Rate of any items and cards increased by 8%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nReduce Demihuman damage by 1%\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48723": {
+    "name": "Gingerbread House Hat",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nGives +1 random stat when equipped.\nMax HP +2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nHP +300\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48724": {
+    "name": "Ice Crystal Crown",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nIncrease Damage to Boss Monster by 8%\nDrop Rate of any items and cards increased by 8%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nIncrease resistance to Neutral property by 1%\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48725": {
+    "name": "Jingle Bell Scarf",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nGives +1 random stat when equipped.\nMax SP +2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nSP +300\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48726": {
+    "name": "Nutcracker Beard",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nGives +1 random stat when equipped.\nIncrease ASPD +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nIncrease Attack Speed by 1%\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48727": {
+    "name": "Nutcracker Shako",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nGives +1 random stat when equipped.\nIncrease MSPD +5%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nIncrease Movement Speed by 1%\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48728": {
+    "name": "Present Bow Eye Patch",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +800\nIncrease EXP gained from killing monsters by 12%\nATK & MATK +1%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nATK, MATK +4\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48729": {
+    "name": "Surprise Gift Poring",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nIncrease EXP gained from killing monsters by 12%\nMax HP +2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nMDEF +2\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48730": {
+    "name": "Toy Soldier Monocle",
+    "desc": "Level up your look with OldschoolRO's exclusive headgear!\n------------------------\nMax Weight +750\nGives +1 random stat when equipped.\nIncrease EXP gained from killing monsters by 12%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nFlee +3, Perfect Dodge +1\n------------------------\nSource:^777777 2026 Christmas^000000\nClass:^6666CC Costume^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48731": {
+    "name": "Koenma Aura",
+    "desc": "-------------------------\nMax Weight +600\nMax HP +2%\nReduce Damage from Demihuman by 1%\nGives +2 random stat when equipped.\n------------------------\n[^663399 Koenma Set ^000000]\nAll Stats +1\nMax HP +2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nReduce damage from Boss monster by 1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48732": {
+    "name": "Koenma Cape",
+    "desc": "-------------------------\nMax Weight +600\nMax HP +2%\nReduce Damage from Demihuman by 1%\nGives +2 random stat when equipped.\n------------------------\n[^663399 Koenma Set ^000000]\nAll Stats +1\nMax HP +2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nReduce damage from near attacks by 1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48733": {
+    "name": "Koenma Headgear",
+    "desc": "-------------------------\nMax Weight +600\nMax HP +2%\nReduce Damage from Demihuman by 1%\nGives +2 random stat when equipped.\n------------------------\n[^663399 Koenma Set ^000000]\nAll Stats +1\nMax HP +2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nReduce damage from long range attacks by 1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48734": {
+    "name": "Yusuke Headgear",
+    "desc": "-------------------------\nMax Weight +700\nATK and MATK +1%\nIncrease Damage to Boss monster by 7%\nGives +2 random stat when equipped.\n------------------------\n[^663399 Yusuke Set ^000000]\nAll Stats +1\nIncrease Damage to Demihuman by 2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nSTR +1, ATK +2\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Upper^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48735": {
+    "name": "Yusuke Mazoku Aura",
+    "desc": "-------------------------\nMax Weight +700\nATK and MATK +1%\nIncrease Damage to Boss monster by 7%\nGives +2 random stat when equipped.\n------------------------\n[^663399 Yusuke Set ^000000]\nAll Stats +1\nIncrease Damage to Demihuman by 2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nINT +1, MATK +2\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48736": {
+    "name": "Yusuke Youki Aura",
+    "desc": "-------------------------\nMax Weight +700\nATK and MATK +1%\nIncrease Damage to Boss monster by 7%\nGives +2 random stat when equipped.\n------------------------\n[^663399 Yusuke Set ^000000]\nAll Stats +1\nIncrease Damage to Demihuman by 2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nDEX +1, HIT +2\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Headgear^000000\nDefense:^0000FF 0^000000\nLocation:^6666CC Mid^000000\nWeight:^009900 10^000000\nJobs:^6666CC All^000000"
+  },
+  "48737": {
+    "name": "Sword Barrier",
+    "desc": "Fear not! These swords can deflect magical attacks.\nIncrease Maximum HP by 10%.\nReduce damage from Demi-Human Race by 10%.\nEnables use of Level 1 ^008800Auto-Guard^000000.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nReduces damage taken from ^6666CCDemihuman^000000 monsters by 1%.\n------------------------\nSource:^777777 Donate^000000\nClass:^6666CC Headgear^000000\nDefense:^0000FF 15^000000\nLocation:^6666CC Lower^000000\nWeight:^009900 100^000000\nJobs:^6666CC All^000000",
+    "slot": 1
   },
   "49000": {
     "name": "Angelic Valkyrie Wings Dark",
@@ -73722,7 +73877,7 @@
   },
   "49018": {
     "name": "Gaia Frozen Wing",
-    "desc": "-------------------------\nMax Weight + 600\nGives +1 random stat when equipped.\nDrop Rate of any items and cards increased by 10%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nMaximum HP +1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
+    "desc": "-------------------------\nMax Weight + 600\nGives +1 random stat when equipped (change via @buildset -> Costume Stats).\nDrop Rate of any items and cards increased by 10%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nMaximum HP +1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
   },
   "49019": {
     "name": "Hiei Sword",
@@ -73734,15 +73889,23 @@
   },
   "49021": {
     "name": "Pegasus Wing",
-    "desc": "[ ^FF0000Cannot be traded. ]^000000\n-------------------------\nMax Weight + 600\nGives +1 random stat when equipped.\nDrop Rate of any items and cards increased by 10%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nMaximum HP +1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
+    "desc": "[ ^FF0000Cannot be traded. ]^000000\n-------------------------\nMax Weight + 600\nGives +1 random stat when equipped (change via @buildset -> Costume Stats).\nDrop Rate of any items and cards increased by 10%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nMaximum HP +1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
   },
   "49022": {
     "name": "Sun Wukong Golden Staff",
-    "desc": "-------------------------\nMax Weight + 600\nGives +1 random stat when equipped.\nDrop Rate of any items and cards increased by 10%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nMaximum HP +1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
+    "desc": "-------------------------\nMax Weight + 600\nGives +1 random stat when equipped (change via @buildset -> Costume Stats).\nDrop Rate of any items and cards increased by 10%.\n------------------------\n[^663399 Sun Wukong Set ^000000]\nAll Stats +1\n--------------------------\n[ ^008000Deposit Effect^000000 ]\nMaximum HP +1%\n--------------------------\nSource:^777777 Donation (Exclusive)^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
   },
   "49023": {
     "name": "Uchiha Madara Gunbai",
-    "desc": "-------------------------\nMax Weight + 600\nGives +1 random stat when equipped.\nDrop Rate of any items and cards increased by 10%.\n------------------------\n[ ^008000Deposit Effect^000000 ]\nMaximum HP +1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
+    "desc": "-------------------------\nMax Weight +600\nMax HP +1%\nReduce Damage from elemental attacks by 2%\n------------------------\n[^663399 Uchiha Madara Set ^000000]\nAll Stats +1\n------------------------\n[ ^008000Deposit Effect^000000 ]\nDecrease Chance of being hit by Critical by 1%\n------------------------\nSource:^777777 Lotti Girl^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
+  },
+  "49024": {
+    "name": "Koenma Jr",
+    "desc": "-------------------------\nIncrease Resistance to all elemental properties by 6%\nGives +2 random stat when equipped.\n------------------------\n[^663399 Koenma Set ^000000]\nAll Stats +1\nMax HP +2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nMax HP +1% & Increase Healing effectiveness +2%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
+  },
+  "49025": {
+    "name": "Yusuke Spirit Gun",
+    "desc": "-------------------------\nMax Weight +700\nIncrease ATK & MATK by 2%\nGives +2 random stat when equipped.\n------------------------\n[^663399 Yusuke Set ^000000]\nAll Stats +1\nIncrease Damage to Demihuman by 2%\n------------------------\n[ ^008000Deposit Effect^000000 ]\nIncrease Critical Damage by 1%\n------------------------\nSource:^777777 Donation Exclusive^000000\nClass:^6666CC Costume Garment^000000\nDefense :^777777 0^000000\nEquipped on :^777777 Garment^000000\nWeight :^777777 10^000000\nApplicable Job :^777777 All^000000"
   },
   "400020": {
     "name": "Beach Ball",
